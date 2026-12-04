@@ -1,8 +1,8 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
 /* ====== এখানে আপনার তথ্য বসান ====== */
-const SUPABASE_URL = 'https://xxxx.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_xxxxx';
+const SUPABASE_URL = 'https://mtxmfihizvlhjvnpyifp.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_PGGTfRsVjXkwAp2cb1uSsg_jtZzeXMe';
 /* ================================== */
 
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
